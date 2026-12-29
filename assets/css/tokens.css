@@ -1,0 +1,162 @@
+/* ============================================================
+   Pusheen & Tommy — Semantic Design Tokens (Material 3 Expressive)
+   Точные значения получены из ui/theme/Color.kt, Theme.kt и Expressive.kt
+   ============================================================ */
+
+@font-face {
+  font-family: 'Nunito';
+  src: url('../fonts/nunito-400.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Nunito';
+  src: url('../fonts/nunito-600.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Nunito';
+  src: url('../fonts/nunito-700.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Nunito';
+  src: url('../fonts/nunito-800.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Light theme — exact warm milk parchment from Color.kt / Theme.kt */
+  color-scheme: light;
+
+  --md-sys-color-primary: #8E3651;
+  --md-sys-color-on-primary: #FFFFFF;
+  --md-sys-color-primary-hover: #7A2D44;
+  --md-sys-color-primary-container: #FFD9E2;
+  --md-sys-color-on-primary-container: #421020;
+
+  --md-sys-color-secondary: #2C6B53;
+  --md-sys-color-on-secondary: #FFFFFF;
+  --md-sys-color-secondary-container: #CFF2E1;
+  --md-sys-color-on-secondary-container: #103627;
+
+  --md-sys-color-tertiary: #7B4E2B;
+  --md-sys-color-on-tertiary: #FFFFFF;
+  --md-sys-color-tertiary-container: #FCE2CE;
+  --md-sys-color-on-tertiary-container: #3E220D;
+
+  --md-sys-color-surface: #FFF8F2;
+  --md-sys-color-surface-dim: #F4E6DD;
+  --md-sys-color-on-surface: #4A3B32;
+  --md-sys-color-on-surface-variant: #69564B;
+
+  --md-sys-color-surface-container-lowest: #FFFFFF;
+  --md-sys-color-surface-container-low: #FFF1EB;
+  --md-sys-color-surface-container: #F9EAE2;
+  --md-sys-color-surface-container-high: #F3E3DB;
+  --md-sys-color-surface-container-highest: #EDDCD5;
+
+  --md-sys-color-outline: #7D6B60;
+  --md-sys-color-outline-variant: #D4C1B6;
+  --md-sys-color-error: #A62B38;
+  --md-sys-color-on-error: #FFFFFF;
+  --md-sys-color-error-container: #FDE4E6;
+  --md-sys-color-on-error-container: #4F1016;
+
+  /* Room & Character accents */
+  --pt-room-frame-bg: #EDE0D6;
+  --pt-pusheen-tint: #FFF0F4;
+  --pt-tommy-tint: #EAF7F0;
+  --pt-winter-accent: #315D7D;
+  --pt-winter-container: #DCECF7;
+  --pt-winter-on-container: #17344A;
+  --pt-coin-gold: #FFC847;
+
+  /* Focus ring (≥ 3:1 contrast) */
+  --pt-focus-ring: #8E3651;
+  --pt-scrim: rgba(42, 28, 22, 0.78);
+
+  /* Typography */
+  --pt-font: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Shape scale from Expressive.kt */
+  --pt-radius-xs: 12px;
+  --pt-radius-sm: 14px;
+  --pt-radius-tile: 20px;
+  --pt-radius-sheet: 28px;
+  --pt-radius-stage: 32px;
+  --pt-radius-pill: 999px;
+
+  /* Motion tokens (effect = critically damped color/opacity transitions) */
+  --pt-ease-effect: cubic-bezier(0.22, 1, 0.36, 1);
+  --pt-dur-fast: 140ms;
+  --pt-dur-med: 220ms;
+
+  /* Layout */
+  --pt-container: 1200px;
+  --pt-gutter: clamp(16px, 4vw, 32px);
+  --pt-header-h: 68px;
+}
+
+/* Dark theme — exact warm espresso palette from Theme.kt */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --md-sys-color-primary: #FFB1C5;
+  --md-sys-color-on-primary: #4A1827;
+  --md-sys-color-primary-hover: #FFC4D3;
+  --md-sys-color-primary-container: #703347;
+  --md-sys-color-on-primary-container: #FFD9E2;
+
+  --md-sys-color-secondary: #9CD8BC;
+  --md-sys-color-on-secondary: #0A3826;
+  --md-sys-color-secondary-container: #234E3C;
+  --md-sys-color-on-secondary-container: #CFF2E1;
+
+  --md-sys-color-tertiary: #E5BE9E;
+  --md-sys-color-on-tertiary: #3E220D;
+  --md-sys-color-tertiary-container: #5B3B22;
+  --md-sys-color-on-tertiary-container: #FCE2CE;
+
+  --md-sys-color-surface: #211A18;
+  --md-sys-color-surface-dim: #191312;
+  --md-sys-color-on-surface: #F6EBE5;
+  --md-sys-color-on-surface-variant: #D7C4BC;
+
+  --md-sys-color-surface-container-lowest: #191312;
+  --md-sys-color-surface-container-low: #2C2220;
+  --md-sys-color-surface-container: #362927;
+  --md-sys-color-surface-container-high: #413431;
+  --md-sys-color-surface-container-highest: #4F3E3B;
+
+  --md-sys-color-outline: #A08B81;
+  --md-sys-color-outline-variant: #5C4943;
+  --md-sys-color-error: #FFB3B8;
+  --md-sys-color-on-error: #5B1018;
+  --md-sys-color-error-container: #6E232A;
+  --md-sys-color-on-error-container: #FFDADF;
+
+  --pt-room-frame-bg: #2C2220;
+  --pt-pusheen-tint: #35252A;
+  --pt-tommy-tint: #1F322A;
+  --pt-winter-accent: #9FD0F2;
+  --pt-winter-container: #203C52;
+  --pt-winter-on-container: #DCF0FF;
+  --pt-focus-ring: #FFB1C5;
+  --pt-scrim: rgba(15, 10, 9, 0.86);
+}
+
+/* Optional quiet winter atmosphere tint when NewYear2027 mode is active */
+:root[data-season="winter"] {
+  --pt-room-frame-bg: #E5E8EC;
+}
+:root[data-theme="dark"][data-season="winter"] {
+  --pt-room-frame-bg: #242933;
+}

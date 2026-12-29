@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pusheen &amp; Tommy — уютный кошачий домик для Android</title>
+  <meta name="description" content="Заботься о Пушин и Томми, обустраивай их домик, подбирай наряды и проводи время вместе.">
+  <meta name="theme-color" content="#FFF8F2">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Pusheen &amp; Tommy">
+  <meta property="og:title" content="Pusheen &amp; Tommy — уютный кошачий домик для Android">
+  <meta property="og:description" content="Заботься о Пушин и Томми, обустраивай их домик, подбирай наряды и проводи время вместе.">
+  <meta property="og:url" content="https://pomidorhs.github.io/pusheen-and-tommy/">
+  <link rel="canonical" href="https://pomidorhs.github.io/pusheen-and-tommy/">
+  <meta property="og:image" content="https://pomidorhs.github.io/pusheen-and-tommy/assets/images/og-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Пушин и Томми обнимаются — игра для Android">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pusheen &amp; Tommy — уютный кошачий домик">
+  <meta name="twitter:description" content="Заботься о Пушин и Томми, обустраивай их домик, подбирай наряды и проводи время вместе.">
+  <meta name="twitter:image" content="https://pomidorhs.github.io/pusheen-and-tommy/assets/images/og-preview.jpg">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/icons/favicon-64.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/nunito-700.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/css/tokens.css?v=89009219">
+  <link rel="stylesheet" href="assets/css/style.css?v=89009219">
+  <script>
+    (function () {
+      var pref = 'auto';
+      try { pref = localStorage.getItem('pt_web_theme') || 'auto'; } catch (e) {}
+      var dark = pref === 'dark' || (pref === 'auto' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+      document.documentElement.classList.add('js-enabled');
+      var m = document.querySelector('meta[name="theme-color"]');
+      if (m) m.setAttribute('content', dark ? '#211A18' : '#FFF8F2');
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Pusheen &amp; Tommy — наверх">
+        <img class="brand-icon" src="assets/icons/favicon-64.png" width="38" height="38" alt="">
+        <span class="brand-name">Pusheen &amp; Tommy</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Разделы сайта">
+        <a href="#pets">Питомцы</a>
+        <a href="#house">Домик</a>
+        <a href="#games">Мини-игры</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Full connected 3-way theme switcher (desktop/tablet) -->
+        <div class="cg cg--soft theme-group" role="group" aria-label="Тема оформления">
+          <button type="button" class="cg-btn" data-theme-btn="auto" aria-pressed="true" title="Как в системе">
+            <span class="cg-face">
+              <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 9 9 0 0 0-9-9Zm0 16V5a7 7 0 0 1 0 14Z"/></svg>
+              <span class="cg-label-text">Авто</span>
+            </span>
+          </button>
+          <button type="button" class="cg-btn" data-theme-btn="light" aria-pressed="false" title="Светлая тема" aria-label="Светлая тема">
+            <span class="cg-face">
+              <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 7a5 5 0 1 0 5 5 5 5 0 0 0-5-5Zm0-5a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V3a1 1 0 0 1 1-1Zm0 17a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1ZM4.2 5.6a1 1 0 0 1 1.4 0l1.4 1.4a1 1 0 0 1-1.4 1.4L4.2 7a1 1 0 0 1 0-1.4Zm12.8 12.8a1 1 0 0 1 1.4 0l1.4 1.4a1 1 0 0 1-1.4 1.4L17 19.8a1 1 0 0 1 0-1.4ZM2 12a1 1 0 0 1 1-1h2a1 1 0 0 1 0 2H3a1 1 0 0 1-1-1Zm17 0a1 1 0 0 1 1-1h2a1 1 0 0 1 0 2h-2a1 1 0 0 1-1-1ZM4.2 18.4 5.6 17A1 1 0 0 1 7 18.4l-1.4 1.4a1 1 0 0 1-1.4-1.4ZM17 5.6 18.4 4.2a1 1 0 0 1 1.4 1.4L18.4 7A1 1 0 0 1 17 5.6Z"/></svg>
+            </span>
+          </button>
+          <button type="button" class="cg-btn" data-theme-btn="dark" aria-pressed="false" title="Тёмная тема" aria-label="Тёмная тема">
+            <span class="cg-face">
+              <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.7 3a8.8 8.8 0 1 0 6.3 14.9A7.4 7.4 0 0 1 14.7 3Z"/></svg>
+            </span>
+          </button>
+        </div>
+
+        <!-- Compact single theme button for narrow mobile screens (320-680px) -->
+        <button type="button" id="mobile-theme-cycle" class="mobile-theme-btn" aria-label="Переключить тему оформления" title="Сменить тему">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 9 9 0 0 0-9-9Zm0 16V5a7 7 0 0 1 0 14Z"/></svg>
+        </button>
+
+        <a id="header-download-btn" class="header-cta" href="#download">Об установке</a>
+
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 7h16a1 1 0 0 0 0-2H4a1 1 0 0 0 0 2Zm0 6h16a1 1 0 0 0 0-2H4a1 1 0 0 0 0 2Zm0 6h16a1 1 0 0 0 0-2H4a1 1 0 0 0 0 2Z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Навигация">
+    <div id="drawer-scrim" class="drawer-scrim"></div>
+    <div class="drawer-panel">
+      <div class="drawer-top">
+        <strong>Pusheen &amp; Tommy</strong>
+        <button type="button" id="drawer-close" class="cg-icon-btn" aria-label="Закрыть меню">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m18.3 5.7-1.4-1.4L12 9.2 7.1 4.3 5.7 5.7l4.9 4.9-4.9 4.9 1.4 1.4 4.9-4.9 4.9 4.9 1.4-1.4-4.9-4.9 4.9-4.9Z"/></svg>
+        </button>
+      </div>
+      <nav class="drawer-nav" aria-label="Мобильное меню">
+        <a href="#pets">Питомцы</a>
+        <a href="#house">Домик, мебель и гардероб</a>
+        <a href="#games">Шесть мини-игр</a>
+        <a href="#gallery">Галерея</a>
+        <a id="drawer-download-link" href="#download">Об установке</a>
+        <a href="#faq">Частые вопросы</a>
+      </nav>
+      <div>
+        <div class="drawer-group-label">Тема оформления</div>
+        <div class="cg cg--full" role="group" aria-label="Выбор темы">
+          <button type="button" class="cg-btn" data-theme-btn="auto" aria-pressed="true"><span class="cg-face">Авто</span></button>
+          <button type="button" class="cg-btn" data-theme-btn="light" aria-pressed="false"><span class="cg-face">Светлая</span></button>
+          <button type="button" class="cg-btn" data-theme-btn="dark" aria-pressed="false"><span class="cg-face">Тёмная</span></button>
+        </div>
+      </div>
+      <div>
+        <div class="drawer-group-label">Сезон домика</div>
+        <div class="cg cg--full" role="group" aria-label="Выбор сезона">
+          <button type="button" class="cg-btn" data-season-btn="auto" aria-pressed="true"><span class="cg-face">Авто</span></button>
+          <button type="button" class="cg-btn" data-season-btn="normal" aria-pressed="false"><span class="cg-face">Обычный</span></button>
+          <button type="button" class="cg-btn" data-season-btn="winter" aria-pressed="false"><span class="cg-face">Зима</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <noscript>
+      <div class="container">
+        <div class="noscript-banner">
+          JavaScript отключён — переключение комнат и галереи недоступно, но вся информация о Pusheen &amp; Tommy и инструкция по установке APK открыты ниже.
+        </div>
+      </div>
+    </noscript>
+
+    <!-- ===================== HERO ===================== -->
+    <section id="top" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1>Pusheen &amp; Tommy</h1>
+            <p class="hero-lead">Заботься о Пушин и Томми, обустраивай их домик, подбирай наряды и проводи время вместе.</p>
+            <div class="hero-actions">
+              <a id="hero-download-btn" class="btn-primary" href="#house">Посмотреть игру</a>
+              <a id="hero-secondary-btn" class="btn-secondary" href="#download">О скачивании</a>
+            </div>
+            <div class="hero-meta">
+              <span id="hero-version-text">Версия <strong>1.3.2</strong> · предпросмотр 1.4.0 «Живой домик»</span>
+              <span>Прямой подписанный APK для Android 7.0 и выше</span>
+            </div>
+          </div>
+
+          <div class="room-showcase">
+            <div id="hero-frame" class="room-frame" data-snow="off">
+              <img id="hero-img" src="assets/images/hero-together-day.webp"
+                   width="1080" height="549"
+                   alt="Пушин и Томми вдвоём на розовом коврике в солнечном общем домике">
+              <div class="room-snow" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <div class="room-frame-actions">
+                <button type="button" id="hero-zoom-btn" class="cg-icon-btn" aria-label="Увеличить сцену">
+                  <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 10V5h5v2H7v3H5Zm9-5h5v5h-2V7h-3V5ZM7 14v3h3v2H5v-5h2Zm12 0v5h-5v-2h3v-3h2Z"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="hero-caption-line">
+              <span id="hero-caption">Общий домик · Пушин и Томми вместе</span>
+            </div>
+
+            <div class="room-controls">
+              <div class="cg" role="group" aria-label="Выбор питомца или общего домика">
+                <button type="button" class="cg-btn" data-hero-who="pusheen" aria-pressed="false"><span class="cg-face">Пушин</span></button>
+                <button type="button" class="cg-btn" data-hero-who="tommy" aria-pressed="false"><span class="cg-face">Томми</span></button>
+                <button type="button" class="cg-btn" data-hero-who="together" aria-pressed="true"><span class="cg-face">Вместе</span></button>
+              </div>
+              <div class="room-subcontrols">
+                <button type="button" id="hero-time-btn" class="chip-btn" aria-pressed="false">День</button>
+                <div class="cg cg--mini" role="group" aria-label="Сезон домика">
+                  <button type="button" class="cg-btn" data-season-btn="auto" aria-pressed="true"><span class="cg-face">Авто</span></button>
+                  <button type="button" class="cg-btn" data-season-btn="normal" aria-pressed="false"><span class="cg-face">Обычный</span></button>
+                  <button type="button" class="cg-btn" data-season-btn="winter" aria-pressed="false"><span class="cg-face">Зима</span></button>
+                </div>
+                <button type="button" id="hero-walk-btn" class="chip-btn" aria-pressed="false" title="Покадровый обзор: 3 кадра прогулки">Прогулка · 3 кадра</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="season-strip" class="season-strip" hidden></div>
+      </div>
+    </section>
+
+    <svg class="wave-rule" viewBox="0 0 1200 18" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            d="M0 9 Q 30 1 60 9 T 120 9 T 180 9 T 240 9 T 300 9 T 360 9 T 420 9 T 480 9 T 540 9 T 600 9 T 660 9 T 720 9 T 780 9 T 840 9 T 900 9 T 960 9 T 1020 9 T 1080 9 T 1140 9 T 1200 9"/>
+    </svg>
+
+    <!-- ===================== PETS ===================== -->
+    <section id="pets" class="section-band reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>Два котика и их общий день</h2>
+          <p>У каждого питомца своё настроение, сытость, бодрость, чистота и маленькие желания.</p>
+        </div>
+
+        <div class="pets-stage">
+          <div class="pets-duo">
+            <article class="pet-row pet-row--pusheen">
+              <div class="pet-avatar">
+                <img src="assets/images/pet-pusheen-sit.webp" width="168" height="190" loading="lazy" decoding="async" alt="Пушин сидит и улыбается">
+              </div>
+              <div>
+                <h3>Пушин</h3>
+                <p>Светло-серая полосатая кошечка с мягким характером и любовью к вкусняшкам.</p>
+                <span class="pet-bubble">«Погладимся на диване-облачке?»</span>
+              </div>
+            </article>
+
+            <article class="pet-row pet-row--tommy">
+              <div class="pet-avatar">
+                <img src="assets/images/pet-tommy-sit.webp" width="168" height="190" loading="lazy" decoding="async" alt="Томми сидит с прикрытыми глазками">
+              </div>
+              <div>
+                <h3>Томми</h3>
+                <p>Тёмный котик со светлым пузиком и прикрытыми глазками — любит тепло камина и компанию.</p>
+                <span class="pet-bubble">«Кажется, пора в «Мур-Бистро».»</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="pets-moment-box">
+            <div id="moment-frame" class="moment-frame">
+              <img id="moment-img" src="assets/images/pets-cuddle.webp" width="600" height="375" loading="lazy" decoding="async" alt="Пушин и Томми обнимаются с сердечками">
+            </div>
+            <div class="moment-caption">
+              <div class="moment-title-row">
+                <h3 id="moment-title">Вдвоём и в обнимку</h3>
+                <span id="moment-preview-tag" class="preview-tag" hidden></span>
+              </div>
+              <p id="moment-desc">В общем домике Пушин и Томми могут подходить друг к другу, сталкиваться от неожиданности и обниматься с сердечками.</p>
+            </div>
+            <div class="moment-tabs" role="tablist" aria-label="Сцены с питомцами">
+              <button type="button" class="chip-btn" role="tab" id="mtab-cuddle" data-moment="cuddle" aria-selected="true" aria-controls="moment-panel">Вдвоём</button>
+              <button type="button" class="chip-btn" role="tab" id="mtab-date" data-moment="date" aria-selected="false" aria-controls="moment-panel">Свидание</button>
+              <button type="button" class="chip-btn" role="tab" id="mtab-cinema" data-moment="cinema" aria-selected="false" aria-controls="moment-panel">Кино</button>
+              <button type="button" class="chip-btn" role="tab" id="mtab-wishes" data-moment="wishes" aria-selected="false" aria-controls="moment-panel">Игровые желания</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== HOUSE / FURNITURE / WARDROBE ===================== -->
+    <section id="house" class="section-band section-band--tinted reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>Домик, мебель и гардероб</h2>
+          <p>Собирай интерьер по кусочкам, примеряй образы и встречай смену сезонов прямо в комнате.</p>
+        </div>
+
+        <div class="home-tabs-wrap">
+          <div class="cg cg--full" role="tablist" aria-label="Разделы домика">
+            <button type="button" class="cg-btn" role="tab" id="htab-rooms" data-home-tab="rooms" aria-selected="true" aria-controls="home-panel"><span class="cg-face">Домик</span></button>
+            <button type="button" class="cg-btn" role="tab" id="htab-furniture" data-home-tab="furniture" aria-selected="false" aria-controls="home-panel"><span class="cg-face">Мебель</span></button>
+            <button type="button" class="cg-btn" role="tab" id="htab-wardrobe" data-home-tab="wardrobe" aria-selected="false" aria-controls="home-panel"><span class="cg-face">Гардероб</span></button>
+            <button type="button" class="cg-btn" role="tab" id="htab-winter" data-home-tab="winter" aria-selected="false" aria-controls="home-panel"><span class="cg-face">Зима 2027</span></button>
+          </div>
+        </div>
+
+        <div id="home-panel" class="home-showcase-grid" role="tabpanel" aria-labelledby="htab-rooms">
+          <div id="home-tab-frame" class="home-main-frame">
+            <img id="home-tab-img" src="assets/images/room-sunset.webp" width="960" height="540" loading="lazy" decoding="async" alt="Общий домик на закате">
+          </div>
+          <div class="home-info">
+            <h3 id="home-tab-title">Отдельные комнаты и общий домик</h3>
+            <p id="home-tab-desc">Сначала у Пушин и Томми два своих домика, а потом их можно поселить вместе. За окном меняется время суток, горит камин и мягко светится ночник-звёздочка.</p>
+            <ul id="home-tab-points" class="feature-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MINI-GAMES ===================== -->
+    <section id="games" class="section-band reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>Шесть мини-игр</h2>
+          <p>Зарабатывай монетки и опыт, чтобы покупать угощения, мебель и наряды для котиков.</p>
+        </div>
+
+        <div class="games-layout">
+          <div class="games-picker" role="tablist" aria-label="Список мини-игр">
+            <button type="button" class="game-tab-btn" role="tab" id="gtab-cakes" data-game-id="cakes" aria-selected="true" aria-controls="game-panel">
+              <span class="game-num">1</span><span>Тортики</span>
+            </button>
+            <button type="button" class="game-tab-btn" role="tab" id="gtab-match3" data-game-id="match3" aria-selected="false" aria-controls="game-panel">
+              <span class="game-num">2</span><span>Три в ряд • Кофейня</span>
+            </button>
+            <button type="button" class="game-tab-btn" role="tab" id="gtab-paths" data-game-id="paths" aria-selected="false" aria-controls="game-panel">
+              <span class="game-num">3</span><span>Цветные дорожки</span>
+            </button>
+            <button type="button" class="game-tab-btn" role="tab" id="gtab-catch" data-game-id="catch" aria-selected="false" aria-controls="game-panel">
+              <span class="game-num">4</span><span>Ловля вкусняшек</span>
+            </button>
+            <button type="button" class="game-tab-btn" role="tab" id="gtab-memory" data-game-id="memory" aria-selected="false" aria-controls="game-panel">
+              <span class="game-num">5</span><span>Найди пару</span>
+            </button>
+            <button type="button" class="game-tab-btn" role="tab" id="gtab-puzzle" data-game-id="puzzle" aria-selected="false" aria-controls="game-panel">
+              <span class="game-num">6</span><span>Пятнашки</span>
+            </button>
+          </div>
+
+          <div id="game-panel" class="game-stage" role="tabpanel" aria-labelledby="gtab-cakes">
+            <div class="game-frame">
+              <img id="game-img" src="assets/images/game-cakes.webp" width="1120" height="700" loading="lazy" decoding="async" alt="Игровое поле мини-игры Тортики">
+            </div>
+            <div class="game-details">
+              <div class="game-details-head">
+                <h3 id="game-title">Тортики</h3>
+                <div class="game-actions-inline">
+                  <span id="game-preview-tag" class="preview-tag" >Предпросмотр 1.4.0</span>
+                  <button type="button" id="game-zoom-btn" class="game-zoom-pill" aria-label="Открыть скриншот крупно">
+                    <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 10V5h5v2H7v3H5Zm9-5h5v5h-2V7h-3V5ZM7 14v3h3v2H5v-5h2Zm12 0v5h-5v-2h3v-3h2Z"/></svg>
+                    <span>Крупно</span>
+                  </button>
+                </div>
+              </div>
+              <p id="game-desc">Сортируйте слои тортиков по подставкам и открывайте подарочные места. На поздних уровнях появляются многоэтапные раунды.</p>
+              <span id="game-note" class="note-line"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GALLERY ===================== -->
+    <section id="gallery" class="section-band section-band--tinted reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>Скриншоты и сцены</h2>
+          <p>Реальные кадры из игры без отладочных панелей. Нажми на любой снимок, чтобы открыть его во весь экран.</p>
+        </div>
+
+        <div class="gallery-filters" role="group" aria-label="Фильтр галереи">
+          <button type="button" class="chip-btn" data-gal-filter="all" aria-pressed="true">Все</button>
+          <button type="button" class="chip-btn" data-gal-filter="home" aria-pressed="false">Домик</button>
+          <button type="button" class="chip-btn" data-gal-filter="pets" aria-pressed="false">Питомцы</button>
+          <button type="button" class="chip-btn" data-gal-filter="wardrobe" aria-pressed="false">Магазин и наряды</button>
+          <button type="button" class="chip-btn" data-gal-filter="games" aria-pressed="false">Мини-игры</button>
+          <button type="button" class="chip-btn" data-gal-filter="winter" aria-pressed="false">Зима 2027</button>
+        </div>
+
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== DOWNLOAD & INSTALL ===================== -->
+    <section id="download" class="section-band reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>Скачать и установить</h2>
+          <p>Игра распространяется через прямой подписанный APK для Android — без рекламы и без регистрации на сайте.</p>
+        </div>
+
+        <div class="download-grid">
+          <div class="release-panel">
+            <div class="release-status-row">
+              <span id="release-status-pill" class="status-pill status-pill--preview">Готовим страницу загрузки</span>
+              <span class="winter-tag">Android 7.0 и выше</span>
+            </div>
+            <p id="release-message">Скачивание скоро станет доступно. Как только официальный подписанный APK будет опубликован, здесь появится прямая кнопка загрузки.</p>
+
+            <dl class="release-facts">
+              <div><dt>Публичная версия</dt><dd id="fact-version">1.3.2 (код 10)</dd></div>
+              <div id="fact-size-wrap" hidden><dt>Размер APK</dt><dd id="fact-size"></dd></div>
+              <div id="fact-date-wrap" hidden><dt>Дата выпуска</dt><dd id="fact-date"></dd></div>
+              <div><dt>Файл</dt><dd id="fact-file">PusheenAndTommy.apk</dd></div>
+            </dl>
+
+            <div id="release-sha-box" class="release-sha" hidden>
+              <div class="sha-header">
+                <span>Контрольная сумма SHA-256</span>
+                <button type="button" id="copy-sha-btn" class="sha-copy-btn">Скопировать SHA-256</button>
+              </div>
+              <code id="release-sha-code" tabindex="0"></code>
+              <span id="copy-sha-status" class="sr-only" aria-live="polite"></span>
+            </div>
+
+            <div class="hero-actions">
+              <button type="button" id="release-download-btn" class="btn-primary" disabled aria-disabled="true">Скачивание скоро откроется</button>
+              <a id="release-page-link" class="btn-tonal" target="_blank" rel="noopener noreferrer" hidden>Страница выпуска</a>
+            </div>
+          </div>
+
+          <div class="install-steps">
+            <div class="install-block">
+              <h3>Первая установка</h3>
+              <ol class="install-list">
+                <li><span>Скачайте официальный файл <strong>PusheenAndTommy.apk</strong>.</span></li>
+                <li><span>Откройте загруженный файл из уведомления или папки «Загрузки».</span></li>
+                <li><span>При необходимости разрешите установку приложений для вашего браузера или файлового менеджера.</span></li>
+                <li><span>Подтвердите установку и дождитесь её завершения.</span></li>
+                <li><span>Откройте игру и выберите Google-аккаунт или гостевой режим.</span></li>
+              </ol>
+            </div>
+
+            <div class="install-block">
+              <h3>Обновление без удаления</h3>
+              <ol class="install-list install-list--mint">
+                <li><span>Скачайте новую официальную версию.</span></li>
+                <li><span>Откройте APK поверх уже установленной игры.</span></li>
+                <li><span>Подтвердите обновление.</span></li>
+                <li><span>Откройте игру и проверьте свой прогресс.</span></li>
+              </ol>
+            </div>
+
+            <div class="install-warning">
+              <strong>Не удаляйте игру перед обновлением:</strong> при удалении приложения локальный гостевой прогресс может быть потерян. Если Android сообщает о несовместимости пакета или подписи, не удаляйте игру первым делом — сначала проверьте источник APK и совместимость установленной версии. Не отключайте системную защиту устройства.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section id="faq" class="section-band section-band--tinted reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>Частые вопросы</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Где скачать игру?</summary>
+            <div class="faq-body">Только в разделе «Скачать и установить» на этой странице, когда выпуск опубликован. Игра не размещается в Google Play и распространяется прямым подписанным APK.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Как установить APK?</summary>
+            <div class="faq-body">Скачайте файл, откройте его на телефоне и подтвердите установку. Если система спросит разрешение для конкретного браузера или файлового менеджера, включите его только для этого источника.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Как обновить игру без удаления?</summary>
+            <div class="faq-body">Откройте новый подписанный APK поверх установленной игры и подтвердите обновление. Если вы пользуетесь Google-аккаунтом, перед крупным обновлением желательно дождаться завершения синхронизации.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Что делать, если APK не устанавливается?</summary>
+            <div class="faq-body">Проверьте свободное место и целостность загруженного файла. При сообщении о конфликте подписи не удаляйте приложение — убедитесь, что файл скачан из официального источника и подходит к установленной версии.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Сохраняется ли прогресс?</summary>
+            <div class="faq-body">В гостевом режиме прогресс хранится локально на устройстве и может потеряться при удалении приложения. Со входом через Google прогресс сохраняется в облаке и синхронизируется при наличии связи.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Можно ли играть без Google-аккаунта?</summary>
+            <div class="faq-body">Да, доступен гостевой режим. Для облачной копии и переноса между устройствами потребуется вход через Google.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Можно ли играть без интернета?</summary>
+            <div class="faq-body">Да, уход за котиками, обустройство домика и мини-игры работают локально. Облачная синхронизация и рейтинг требуют подключения к сети.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Какие версии Android поддерживаются?</summary>
+            <div class="faq-body">Поддерживаются смартфоны и планшеты с Android 7.0 и выше (API 24 и новее).</div>
+          </details>
+          <details class="faq-item">
+            <summary>Где читать новости и историю обновлений?</summary>
+            <div class="faq-body" id="faq-telegram-text">Подробная история обновлений публикуется в официальном Telegram-канале проекта.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Pusheen &amp; Tommy</strong>
+        <p id="footer-version">Актуальная версия: 1.3.2. Отдельные материалы с пометкой «1.4.0» показывают готовящееся обновление.</p>
+        <p>Независимый некоммерческий проект для Android. Все права на оригинального персонажа Pusheen и связанные товарные знаки принадлежат их законным правообладателям. Сайт не использует рекламу, аналитику и собственные трекеры.</p>
+      </div>
+      <div class="footer-links">
+        <a id="footer-telegram-link" target="_blank" rel="noopener noreferrer" hidden>Telegram-канал</a>
+        <a href="LICENSE-NUNITO.txt">Лицензия шрифта</a>
+        <a href="#top">Наверх</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== LIGHTBOX ===================== -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-dialog">
+      <div class="lightbox-bar">
+        <span id="lightbox-title" class="lightbox-title">Скриншот</span>
+        <span id="lightbox-count" class="lightbox-count">1 / 1</span>
+        <button type="button" id="lightbox-close" class="cg-icon-btn" aria-label="Закрыть просмотр">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m18.3 5.7-1.4-1.4L12 9.2 7.1 4.3 5.7 5.7l4.9 4.9-4.9 4.9 1.4 1.4 4.9-4.9 4.9 4.9 1.4-1.4-4.9-4.9 4.9-4.9Z"/></svg>
+        </button>
+      </div>
+      <div id="lightbox-stage" class="lightbox-stage">
+        <img id="lightbox-img" src="assets/images/hero-together-day.webp" alt="">
+      </div>
+      <div class="lightbox-nav">
+        <button type="button" id="lightbox-prev" class="btn-secondary">Назад</button>
+        <button type="button" id="lightbox-next" class="btn-secondary">Вперёд</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/site-config.js?v=89009219"></script>
+  <script src="assets/js/springs.js?v=89009219"></script>
+  <script src="assets/js/app.js?v=89009219"></script>
+</body>
+</html>
